@@ -1,0 +1,15 @@
+#Ruta donde se encuentran tus archivos .arb
+arb-dir: lib/l10n 
+
+# Nombre del archivo por default que utilizara Flutter en caso se que el usuario utilice un idioma que no soporta la app 
+# colocar el archivo   .arb (e.g., app_en.arb, app_es.arb) 
+template-arb-file: app_spagnolo.arb 
+
+# Nombre de la clase que generará Flutter para acceder a las traducciones
+output-class: AppLocalizations
+
+# Nombre del file que generara Flutter para acceder a las traducciones
+output-localization-file: app_localizations.dart
+
+# Directorio donde se almacenará el código Dart generado (¡Solución!)
+output-dir: lib/generated/l10n

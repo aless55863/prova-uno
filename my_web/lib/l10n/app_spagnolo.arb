@@ -1,0 +1,678 @@
+{
+"@@locale": "es",
+
+"comment_ui": "--- STRINGHE DELLA UI ---",
+
+
+"categorieAppuntamenti": "Categorías de cita",
+"botAttivo": "Bot Activo",
+"botinattivo": "Bot Inactivo",
+"scrittaCambiamenti": "Para hacer definitivos los cambios, guarda",
+"tabBarAgenda" : "Agenda",
+"tabBarSocial" : "Redes Sociales",
+"tabBarAppuntam" : "Citas",
+"collaboratori":"Empleados",
+
+"testoCartaRappresentanti" : "Representantes",
+"testoCartaIncontroDiLavoro" : "Reunión de trabajo",
+"testoCartaColloquioDiLavoro" : "Entrevista de trabajo",
+"pulsanteMoltepliciDate" : "Crear múltiples fechas", 
+"creaOrariTestoButton" : "crear horarios",
+"myCardButtonCreaOrari" : "Crear Horarios",
+"testoLabel" : "filtra",
+"testoBottonCreaMoltepliciOrari" : "Crear múltiples horarios",
+"testoBottonFiltraSenzaOrari" : "filtrar sin horarios",
+"testoTodos" : "todos",
+"testoLunedi" : "lunes",
+"testoMartedi" : "martes",
+"testoMercoledi" : "miércoles",
+"testoGiovedi": "jueves",
+"testoVenerdi" : "viernes",
+"testoSabato" : "sábado",
+"testoDomenica": "domingo", 
+"testoSenzaOrari" : "Sin horarios",
+"creaOrariSingolarmente" : "Crear horarios individualmente",
+"guidaCreaListaOrari" : "En la parte superior, crea el horario y luego toca el botón añadir, repite esta acción para crear tu lista de horarios.",
+"giorniFestiviCancellatiDate" : "Elige los días festivos o no laborables, que serán excluidos en el paso siguiente, para la creación de las fechas",
+"testoAllaFineSoloPerSocial" : "Esta aplicación (Reserve bot) es un producto independiente y no está de ninguna manera afiliado, soportado o patrocinado por WhatsApp u otras plataformas de mensajería.",
+"testoBottonUlteriore" : "Insertar los horarios para estas fechas",
+"testoBottonRipristinaTutto" : "Regresar al estado inicial",
+"testoBottonEliminaTutto" : "Eliminar todo",
+"testoBottonCancellaDate" : "Borrar todas las fechas", 
+"testoBottonHome" : "Inicio",
+"letteraL" : "L",
+"letteraMa" : "M",
+"letteraMe":  "M",
+"letteraG" : "J", 
+"letteraV" : "V",
+"letteraS" : "S",
+"letteraD" : "D",
+"testoBottonIndietro" : "Volver Atrás",
+"testoBottonAvanti" : "Siguiente",
+"salvaButton" : "guardar",
+"dataInizio": "fecha de inicio",
+"dataFine": "fecha de fin",
+"selezIntervallo":"Selecciona rango",
+"testoBottonCondividiAppuntam":"Compartir cita",
+
+"testoBottonNo" : "No",
+"testoBottonOk" : "Ok",
+"testoBottonConcedi" : "Aceptar",
+"testoBottonContinua" : "Continuar",
+"testoStatoIniziale" : "Estado inicial",
+"testoBottonSostituisci" : "Reemplazar",
+"testoBottonAggiungi" : "Añadir",
+"testoBottonCancella" : "Borrar",
+"testoBottonElimina" : "Eliminar",
+"testoBottonEsci" : "Salir", 
+"testoAvviso" : "Aviso",
+
+"illimitati": "ilimitado",
+
+
+
+
+
+"campiObbligatori":"Los siguientes campos están vacíos pero son obligatorios, ",
+"vuoiEliminareEvento":"¿Desea eliminar el título del evento {elemento1}, con fecha de inicio {elemento2} y fecha de finalización: {elemento3}?",
+"vuoiEliminarePartecipante":"¿Desea eliminar al participante {elemento1} del evento con título «{elemento2}»?",
+"nonPartecipanti":"¡Aún no hay participantes para este evento!\n Una vez que haya participantes, puede compartirlos por WhatsApp seleccionando una de estas opciones: ",
+"nonPartecipantiSolo":"Todavía no hay participantes para este evento.",
+
+"titoloEvento":"Ingrese el título (necesario)",
+"titoloCondividiPartecipante":"Compartir participantes",
+
+
+"partecipantiSolo":"Participantes",
+
+"condividiPartecipanti":"La función compartirá la lista de participantes con el colaborador en la entrada del evento. Este último deberá tener instalada nuestra aplicación «Reserve Bot» en su teléfono móvil. De esta forma, al escribir el código o el nombre del participante, podrá ver sus datos y marcar la llegada del participante al evento.",
+"condividi":"Compartir",
+"condividiEvento":"Compartir evento",
+"testoInviaEvento":"Enviar evento",
+"testoInviaPartecipanti":"Enviar participantes",
+"titoloCondividiWhatsapp":"Compartir participantes",
+"testoPr":"Pr",
+"testoOrganizzatore":"Organizador",
+"testoStaffPorta":"Staff Entrada",
+"titoloMessaggioDiTesto":"Mensaje de texto",
+"descrizionePrOrganizatore":"El PR envía los participantes del evento como un ARCHIVO al organizador, que verá todo desde nuestra aplicación exactamente igual que tu. Debe tener nuestra aplicación instalada.",
+"descrizioneOrganizatoreStaff":"El organizador envía el ARCHIVO, con todos los participantes recibidos por el PR al personal de la entrada, que verá todo en nuestra aplicación. Debe tener nuestra aplicación instalada",
+
+"descrizionePartecipantiMessagioTesto":"La lista de participantes se envía como un simple mensaje de texto, ideal para relaciones públicas independientes",
+
+
+"titoloDatiNecessariEvento":"Datos necesarios",
+"descrizioneInviaEvento":"Haciendo clic en 'Compartir evento', enviará a tus PR o colaboradores a través de WhatsApp la tarjeta del evento que creó, solo si ellos ya tienen instalada esta aplicación la verán exactamente igual que tu.",
+"testoInviaEventoDueWhatsapp":"Envía la tarjeta de evento que creaste a tus PR o colaboradores.\nSolo si ya tienen instalada esta aplicación la verán exactamente igual que tú. ¿Desde qué WhatsApp quieres enviar el evento creado?",
+
+
+"descrizioneCondivideListaPartecipantiFile":"Comparte la lista de participantes del evento al staff a la entrada como File",
+"descrizioneCondivideListaPartecipantiTesto":"Comparte la lista de participantes del evento como simple mensaje de texto",
+
+"mettiNickName":"Introduce tu apodo, será visible para el organizador para cada participante, sin el número de móvil del participante.",
+"descrizioneCondividiWhatsapp":"Haz clic en la opción para compartir los participantes del evento por WhatsApp. Como archivo o como un simple mensaje de texto.",
+"messagioAppsWhatsAppVuote":"No se encontró ninguna versión de WhatsApp en su dispositivo.",
+
+"datiNecessariEvento":"Los datos necesarios del evento se comunicarán por defecto a quienes te contacten en tu chat, junto con las fechas y horarios de inicio y fin del evento. Si dejas la opción «invitados adicionales» en 0, se le informará al participante que no podrá venir acompañado de otras personas.",
+
+"salvaPrimaEvento":"Debes antes guardar el evento y luego podrás compartirlo",
+
+"titoloDatiOpzionaliEvento":"información opcional",
+"datiOpzionaliEvento":"Los datos opcionales, como «información adicional» y «añadir cambios», si se introducen, serán comunicados por el bot a los participantes del evento en el menú principal del chat. La opción «añadir cambios» puede ser muy útil si se desea comunicar cambios de última hora a los participantes.",
+
+"eliminaTuttoEventi":"¿Quieres eliminar todos los eventos? Al pulsar el botón de eliminar, también se borrarán las listas de participantes y la configuración de redes sociales. Recuerda que puedes pausar el bot (pulsando el botón verde) para que deje de responder a las notificaciones.",
+
+"guidaEventiTreScreenTitolo1":"1. Uso recomendado",
+"guidaEventiTreScreenTesto1":"Utiliza el calendario tanto para crear eventos como para verlos; puedes pulsar los botones con los meses y hacer clic en la fecha.",
+"guidaEventiTreScreenTitolo2":"Misma fecha",
+"guidaEventiTreScreenTesto2":"Puedes crear eventos con la misma fecha de inicio, pero te recomendamos que cambies los demás parámetros.",
+
+
+"informazioniAggiuntiveFacoltativo":"Información adicional (opcional)",
+
+
+"aggiungiLuogo":"Agregar ubicación (necesario)",
+"modificheEventoFacoltativo":"Agregar cambios que ocurrieron después de que se creó el evento (opcional)",
+"prezzoStandard":"Precio",
+
+"luogoEvento":"Lugar del evento",
+"e":"y",
+"ospitiIllimitati":"Acompañantes ilimitados",
+"ospitiAggiuntivi":"Acompañantes adicionales",
+"ingressoStandard":"Entrada standard",
+"informazioniPrive":"Introduce la información para el área VIP (opcional). Por ejemplo: mesa y tres acompañantes incluidos en el precio.",
+"donneGratis":"Chicas gratis",
+"quantiOspiti":"cuántos invitados",
+"creaEvento":"crea evento",
+"togliFiltro":"quitar el filtro",
+"erroreDiBattitura":"¡Te equivocaste a escribir! Inténtalo de nuevo",
+"caricamentoPartecipanti":"Cargando participantes...",
+"creaDateEvento":"Crea las fechas de inicio y fin de tu evento. Pulsa dos veces la misma fecha si tu evento termina el mismo día; de lo contrario, pulsa dos fechas diferentes. Por último, pulsa Guardar en la esquina superior derecha.",
+
+
+
+
+"limiteCreazioneDate":"Has superado el límite máximo para crear nuevas fechas para la categoría {elemento1}",
+"@limiteCreazioneDate" : {
+       "placeholders": {
+             "elemento1": {
+                 "type": "String"
+             }
+         }
+},
+
+
+"limiteCreazioneOrari":"Has superado el límite máximo para crear nuevos horarios para la categoría {elemento1}",
+"@limiteCreazioneOrari" : {
+       "placeholders": {
+             "elemento1": {
+                 "type": "String"
+             }
+         }
+},
+
+"testoSicuroEliminarData":"¿Estás seguro que deseas eliminar la fecha {elemento1}?",
+"@testoSicuroEliminarData" : {
+       "placeholders": {
+             "elemento1": {
+                 "type": "String"
+             }
+         }
+},
+
+"dataContieneAppuntamenti": "La fecha {elemento1} no puede ser eliminada porque contiene citas.",
+"@dataContieneAppuntamenti" : {
+       "placeholders": {
+             "elemento1": {
+                 "type": "String"
+             }
+         }
+},
+
+"testoNonPuoCreareAppuntamenti": "En esta etapa no puedes crear citas, debes continuar con los siguientes pasos y luego de guardar todo, podrás crear citas",
+"lAppNonHaPermissiNotifiche": "La aplicación no tiene permisos de notificación. Para usarla, en la siguiente pantalla de Configuración, busca el nombre de la aplicación, «Reserve_bot», haz clic en ella y otorga los permisos.",
+"testoPermissiContattiBloccati": "Se han bloqueado los permisos de los contactos. No podrás seleccionar WhatsApp. Solo podrás reactivarlos manualmente en la configuración del celular.",
+"testoNegatoPermissiContatti": "Has denegado los permisos para leer los contactos, por lo que no podrás seleccionar WhatsApp",
+
+"testoPermessoContatti" : "El bot para agendar cita en WhatsApp, necesita el permiso de los contactos, ningún dato será guardado en servidores externos. ¿Quieres continuar?",
+"orariAllDelete" : "¿Quieres borrar todos los horarios que ves en la pantalla?",
+"appuntamentiEditaCancella" : "¿Estás seguro de que quieres cancelar la cita de {elemento1}, a las {elemento2}, a nombre de {elemento3}?",
+"@appuntamentiEditaCancella" : {
+       "placeholders": {
+             "elemento1": {
+                 "type": "String"
+             },
+             "elemento2": {
+                 "type": "String"
+             },
+             "elemento3": {
+                 "type": "String"
+             }
+         }
+},
+"crearePrimaGliOrari": "Primero debes crear los horarios y luego podrás añadirlos a las fechas",
+"orariAddOUpdate" : "La fecha {dateString} ya tiene horarios. ¿Quieres eliminar los horarios preexistentes y reemplazarlos con los recién creados? ¿O quieres añadir los horarios recién creados a los horarios preexistentes?",
+"@orariAddOUpdate": {
+"placeholders": {
+         "dateString": {
+                 "type": "String"
+             }
+     }
+},
+"eliminaTutto" : "¿Quieres Eliminar todo? Si presionas Eliminar, se borrarán fechas, horarios, redes sociales, reservas realizadas. Te recordamos que también puedes pausar el bot de esta categoría.",
+"checkWhatsApp" : "Si desmarcas se borrarán también todos los contactos que has elegido. ¿De verdad quieres borrar tus selecciones?",
+"checkUnoSolo" : "Debe haber al menos una red social seleccionada para que el bot pueda responder. Te recordamos que puedes pausar todo, de esta manera la respuesta del bot no será enviada",
+"dateSenzaOrario": "Si quieres continuar, debes crear los horarios para las fechas: {dateString}. O en la pantalla anterior, toca la X para borrar la fecha que no quieres utilizar",
+"@dateSenzaOrario": {
+"placeholders": {
+         "dateString": {
+                 "type": "String"
+             }
+     }
+},
+"deleteTutto": "¿De verdad quieres borrar todas las fechas y los horarios?",
+"eliminaOrario": "¿Estás seguro de querer eliminar el horario {elemento1}?",
+"@eliminaOrario": {
+"placeholders": {
+         "elemento1": {
+                 "type": "String"
+             }
+     }
+},
+"dateOrariAlloStatoIniziale" : "¿De verdad quieres que las fechas y los horarios regresen al estado inicial, como hoy al abrir la app?",
+"escoDeleteDate": "Si presionas SALIR se perderán todos los cambios realizados, antes tienes que guardar las modificaciones que has hecho.",
+"testoDataAppuntamento": "Fecha",
+"testoOrarioAppuntamento": "Hora",
+"testoNomeAppuntamento": "Nombre", 
+"testoContatto": "Contacto",
+"testoDaCheSocial": "Desde qué red social",
+"testoCheAgenda": "Qué agenda",
+"testoSpecialita": "Especialidad",
+"testoDataInvioDati": "Fecha de envío de datos",
+"testoCreaAppuntamento": "Crear cita", 
+"testoNomeCognome": "nombre",
+
+"testonegozioAppuntamento": "categoría",
+"testoDataRegistroAppuntamento": "Fecha de registro",
+"testoPrenotato":"reservado",
+"testoLibero":"disponible",
+"testoCreaAppunt":"crear cita",
+
+
+"bottonSalvaAppuntamento": "Guardar cita",
+"testoAppuntamentiPer" : "Citas para",
+"testoCondividiLista": "Compartir lista",
+"testoNonCiSonoAppuntamenti": "No hay citas",
+"testoData": "Fecha",
+"testoAppuntamento": "Cita",
+"bottonCancellaAppuntamento": "Cancelar Cita",
+"testoPrenot": "Reserv.",
+
+
+
+"testoPrincipaleSheetOrariMultipli": "Todos los horarios se generarán automáticamente según las horas de apertura y cierre de tu jornada laboral. También deberás incluir en el cálculo la duración promedio de cada cita",
+
+"daCheOra": "Desde qué hora",
+"finoCheOra": "Hasta qué hora",
+"inizioPausa": "Inicio de pausa",
+"finePausa": "Fin de pausa",
+"campoRichiesto": "es obligatorio",
+"testoMinutiRichiesti":"Se requieren minutos",
+
+
+"testoIniziale":"de inicio",
+"testoFinale":"de fin",
+"testoInizioPausa":"de inicio pausa",
+"testoTerminePausa":"de fin pausa",
+
+
+"scegliOrario": "Elige el horario {titolo}",
+"@scegliOrario": {
+         "placeholders":{
+             "titolo": {
+                 "type": "String"
+             }
+}
+         },
+"testoAzioneConSuccesso": "La acción se ha ejecutado con éxito",
+"orariInseritiDateScelte": "Los horarios han sido insertados para las fechas seleccionadas.",
+"testoSelezionaLeDate": "Selecciona las fechas",
+
+
+"guidaUsoPersonaleTitolo" : "🙋 Para uso personal: Para cualquier tipo de cita",
+"guidaUsoPersonale" : "¿No te puedes ver con alguien porque ambos están muy ocupados? Tú sugieres las fechas y horas disponibles, y una vez que la otra persona elige, el bot guarda la cita. Ejemplos: ¿Quieres organizar un café con un amigo o con tu hijo que no vive contigo? ¿eres profesor y quieres programar reuniones con padres? ¿quieres que tus alumnos elijan cuándo hacer el examen?",
+
+
+"guidaEventiTitolo": "📢 Para eventos, festivales, reuniones públicas, discotecas, asociaciones y public relations",
+"guidaEventi": "Para RRPP, relaciones públicas, promotor y organizadores. Anuncia tu evento público en redes sociales o con un cartel en la calle, indicando tu contacto de chat ( ej., WhatsApp, Facebook, Instagram, etc.), el bot responderá automáticamente a números desconocidos y/o a tus contactos de la agenda telefónica y gestionará las solicitudes de participación y te proporcionará una lista de participantes con sus datos, que podrás compartir con tus colaboradores mediante un botón en la aplicación. Cada participante recibirá un código de identificación. Tu colaborador debe tener instalada nuestra aplicación «Reserve bot», donde al introducir el código o el nombre del participante (en su interfaz gráfica) aparecerán inmediatamente los datos del participante, agilizando la fase de entrada al evento.",
+
+
+"guidaListaCategoriaTitolo" : "❓Ejemplos de categorías:\n",
+"guidaListaCategoria" : "- Freelancers \n- Barberos \n- Salones de masaje \n- Asistencia técnica, hidráulicos, etc. \n- Para entrevistas de trabajo \n- Eventos públicos, discotecas \n- Entrenadores personales \n- Clases particulares \n- Consultorio médico \n- Representantes \n- Contador \n- etc.",
+"guidaMaggioriDettagliTitolo" : "🔎 Más detalles.\n",
+"guidaMaggioriDettagli" : "🤖 El bot programa automáticamente citas de cualquier tipo, lo cual es muy útil también para tu vida personal. Además, tus clientes y los contactos pueden cancelar posteriormente sus citas previamente programadas interactuando con el bot en el chat. Lo más importante es que puedes elegir con qué contactos se comunicará el bot; por ejemplo, solo con uno o algunos contactos guardado en tu celular, o configurar el bot para que chatee con todos, incluso con números de teléfono desconocidos que no estén en tus contactos (útil para eventos públicos y discotecas). Puedes programar una cita personalmente en la app con la función de agenda manual, todo se comunica inmediatamente al bot para evitar citas duplicadas con la misma fecha y hora",
+
+
+"selezionaLaCategoria" : "Selecciona la categoría",
+
+"cartaUsoPersonale" : "Uso personal",
+"cartaProffessionisti" : "Profesionales",
+"cartaEventi" : "Eventos públicos",
+"cartaNegozi" : "Tiendas",
+
+
+"testoGuidaAlleCategorie":"Guía de las categorías",
+
+
+"testoContinuaEsalva":"Continúa editando y al final pulsa guardar.",
+"testoContinuaEavanti":"Continúa editando y a la fin pulsa siguiente.",
+"testoContinuaSelezzionareDate": "continúa a seleccionar las fechas y a la fin pulsa guardar.​​",
+"testoSalvaRendereDefinitivaModifica": "Pulsa guardar para que el cambio sea definitivo.",
+
+
+
+"guidaCarteTitoloInAltoHome" : "Automatiza tu chat",
+"guidaCarteUnoInAltoHome" : "El bot que agenda tus citas respondiendo por ti a los mensajes entrantes en tu chat.",
+"guidaCarteDueInAltoHome" : "En el chat, el cliente o amigo elige la fecha y hora que configures en la aplicación, y el bot guarda la cita en la nuestra app.",
+"guidaCarteTreInAltoHome" : "El bot solo responde a los contactos que deseas. También puedes agendar y cancelar citas tú mismo desde la app.",
+"guidaCarteQuattroInAltoHome" : "máxima privacidad para todos los datos, ya que solo se guardarán en tu dispositivo",
+
+
+
+"guidaDataInizioFine": "En esta pantalla, toca una fecha de inicio y luego una fecha de fin. De esta manera seleccionarás un grupo de fechas consecutivas.",
+"guidaBottoneSalva": "En la parte superior derecha toca Guardar, así todas las fechas seleccionadas serán añadidas para el próximo paso, a parte de los días de la semana que elegiste de excluir en el paso previo",
+"testoCreaOrari": "Crear horarios para esta fecha",
+"guidaOrariPerData": "En la parte superior, elige el horario para esta fecha y luego toca el botón añadir, repite esta acción para crear tu lista de horarios. Y luego toca el botón en la parte inferior derecha «Siguiente»",
+"testoInformazioniImportante": "Información importante",
+"guidaAggiungereAppuntamenti": "Una vez finalizada la fase de creación de tus fechas y horarios, esta pantalla es muy importante, aquí podrás agendar personalmente una cita tocando un horario, podrás visualizar o eliminar todos los datos de las citas, compartir tus citas con los demás, etc...",
+"testoGuidaUso": "Guía de uso",
+"hoCapito": "he entendido",
+
+"citaCreataInApp" : "creada desde la app",
+
+
+
+"contattiSelezionati" : "contactos selecionados",
+"erroreCaricamentoContatti" : "Error al cargar los contactos",
+"selezionaContatti" : "Seleciona los contactos para el bot",
+
+"socialWhatsAppSconisciuti" : "WhatsApp desconocidos",
+
+
+"testoPerCrearePocheDate": "Si solo necesitas crear una fecha",
+"guidaToccaNelCalendarioPerLeDate": "Toca la fecha en la parte superior del calendario y luego toca la misma fecha en el calendario para crear los horarios",
+"testoCreareMolteDate": "Si necesitas crear más de una fecha",
+
+
+
+"guidaSocialUnoTitolo" : "Paso fundamental",
+"guidaSocialUno" : "Debes seleccionar al menos una red social para permitir al bot escuchar y responder a los mensajes entrantes en tu chat. Después, si quieres desactivar la respuesta automática del bot, toca el botón verde arriba a la izquierda",
+"guidaSocialDueTitolo" : "WhatsApp Contactos",
+"guidaSocialDue" : "Si seleccionas «Contactos de WhatsApp», debes seleccionar al menos un contacto que ya tengas en tu dispositivo",
+
+"guidaSocialTreTitolo" : "WhatsApp Números desconocidos",
+"guidaSocialTre" : "Si seleccionas «Números desconocidos» de WhatsApp, permitirás que el bot responda a los números que no estén registrados en tu dispositivo. Además de los números desconocidos, si quieres que el bot también responda a algunos o a todos los contactos de tu agenda, debes seleccionarlos pulsando el botón «Contactos de WhatsApp».",
+"guidaSocialQuattroTitolo" : "Puedes seleccionar ambos",
+"guidaSocialQuattro" : "Entonces nota: Puedes seleccionar tanto «Contactos de WhatsApp» como «Números desconocidos de WhatsApp». De esta forma, el bot podrá responder en tu WhatsApp tanto a números desconocidos como a los contactos que hayas seleccionado",
+
+
+
+
+"guidaCreareMolteDate": "Toca el botón «Crear varias fechas» o continúa seleccionando fechas en el calendario y luego toca el botón «Crear horarios» para facilitar la creación de la agenda",
+"guidaCancellaDataTitolo":"Eliminar las fechas",
+"guidaCancellaData":"Para eliminar una fecha, debes presionar la fecha en el calendario durante dos segundos",
+
+
+"inAttesaLista":"Esperando la lista...",
+"listaNonInviata":"El organizador aún no ha pulsado el botón en la app «compartir participantes» para enviarte la lista de participantes del evento en tu WhatsApp, Drive o Gmail.",
+"cliccaSulMessaggio":"Una vez que el organizador lo hará, haces clic en el mensaje recibido en tu WhatsApp, Drive o Gmaily y Reserve Bot se abrirá automáticamente con la lista completa.",
+"digitaCodiceNome":"Cuando llegará la lista, ingresas el código o el nombre del participante en la interfaz de usuario que aparecerá: ya verás sus datos y podrá marcar su llegada, agilizando así su entrada al evento.",
+
+
+
+
+
+"testoIlPasoApaso": "Nuestro paso a paso",
+"guidaDelPasoApaso": "Solo la primera vez serás guiado en un paso a paso, posteriormente en cada pantalla deberás tocar el icono con este símbolo : ❓ para volver a ver la guía de uso",
+"guidaOrariUnaApiuDate": "En la parte inferior toca una o más fechas para añadirles los horarios recién creados. Una vez finalizada la selección de las fechas, toca el botón guardar. Repite este procedimiento hasta que todas las fechas tengan horarios",
+"testoCreaOrariLavoro": "Crea múltiples horarios ",
+"guidaAlteranativaMoltiOrari": "Esta es una alternativa veloz para crear múltiples horarios con pocos clics, toca el botón «Crear múltiples horarios»",
+"strumentiInAiuto": "Herramientas de ayuda",
+"guidaFiltraDate": "Si tocas un día de la semana (ej. lunes) se seleccionarán todas las fechas con ese día. Además hay un botón para filtrar solo las fechas sin horarios, y también hay una casilla para filtrar libremente... Además si quieres volver a ver esta guía toca este símbolo ❓",
+"deselezionareTuttiConttat": "Deselecc. todos",
+"selezionareTuttiConttat": "Selec. todos",
+"testoAltreDate": "Otros chats2",
+"numeriNonPresentiWhatsapp": "No agendados",
+"numeriNonPresentiWhatsappDos": "en WhatsApp.",
+"numeriNonInRubrica": "Números no registrados en el teléfono",
+"testoIlBotRispondera": "El bot responderá",
+"testoBottonContatti": "Contactos",
+"testoQuandoIlBotSaraAttivo": "El bot responderá a la plataforma de mensajería",
+"testoSelezionato":"seleccionado",
+"testoContatti":"contactos",
+"testoNumSconosciuti":"num. desconocidos",
+
+"nessunaEsssecuzioneEsseguita": "Selecciona al menos una red social",
+"testoSalvandoModifiche": "Guardando modificaciones",
+"testoCaricando": "Cargando",
+"testoMessagioStreamUno" : "Abriendo base de datos",
+"testoMessagioStreamDos" : "Espera dos segundos",
+"testoMessagioStreamTres" : "Finaliza",
+"eliminaDateVuote" : "elimina fechas vacías",
+"aggiornaOra" : "Actualiza",
+"aggiornaOraTesto" : "Está disponible una nueva versión del app. para mejorar tu experiencia. Quieres hacer la actualización indispensable?",
+"aggiornaOraTitolo" : "Actualización disponible",
+"perNome":"por nombre",
+"perId":"por id",
+"ospitiMassimo":"máximo de acompañantes:",
+"organizzatoreOCollaboratore":"Si eres RRPP, organizador o promotor del evento, toca el botón «Crear eventos». Si eres un colaborador que recibirá a los asistentes en la entrada, toca el botón «Día del evento».",
+"organizzatore":"Crea eventos",
+"collaboratore":"Día del evento",
+
+
+
+"senzaServiziDipendentiTitolo":"Sin servicios ni empleados",
+"senzaServiziDipendentiTesto":"Por el momento, esta categoría «Tiendas»  aún no ha implementado la funcionalidad para programar citas en función de los servicios que ofrece tu tienda y, actualmente, todas las citas se guardan en la agenda de una sola persona (el propietario).",
+"prossimamenteTitolo":"Proximamente",
+"prossimamenteTesto":"En futuras actualizaciones, esta categoría «Tiendas» permitirá a cada empleado tener su propia agenda de citas en función de sus turnos de trabajo y los servicios que realiza.",
+
+"botAttivato":"El bot será activado y responderá a las notificaciones (mensajes en tus chats) según tu configuración, solo a los números de teléfono móvil o contactos que has elegido",
+"botDisattivato":"El bot será desactivado y no responderá a ninguna notificación ni mensaje en tus chats.",
+"batteriaNonOttimizzata": "En algunos modelos de teléfono móvil, «Reserve bot» podria funcionar mal o no funcionar en absoluto y podria no responder a las notificaciones (mensajes), especialmente cuando la pantalla del teléfono está apagada (negra, pantalla de bloqueo). Intente configurar la batería en modo no optimizado. El consumo de batería será mínimo porque solo necesita permitir que «Reserve bot» se active durante una fracción de segundo para responder al mensaje. En la siguiente pantalla, busque «Reserve bot» en todas las aplicaciones (interactuando con la interfaz de usuario) y otorgue el permiso.",
+"noNotificaPersistente": "No tienes nuestra notificación de información persistente en el barra de notificaciones. En muchos modelos de teléfonos móviles, «Reserve bot» puede funcionar de forma intermitente (ocasionalmente, de forma discontinua) o no funcionar en absoluto y no responder a algunas notificaciones (mensajes) que te llegan. En la siguiente pantalla de «Información de la aplicación» de «Reserve bot», toca «Notificaciones» y habilita «Todas las notificaciones de Reserve bot». Aunque, solo enviaremos una notificación de información persistente y ninguna otra.",
+
+"tavoli":"Mesas",
+"tavoliPrenotati":"Mesas reservadas",
+"areaPrive":"área VIP",
+
+
+
+
+
+"comment_bot": "--- **************   TUTTO BOT   ******************************   ---",
+
+"comment_bot_Eventi": "--- ***************  BOT  EVENTI   ******************    ---",
+
+"ciao":"hola",
+"scriviMessaggio":"Escribe un mensaje",
+"aggiungiPartecipanti":"Agrega un participante",
+"testoRitentaDigitareSolo":"Intenta a escribir de nuevo.",
+
+"testoHaiInserito":"Has escrito",
+
+"tavoliMassimiDisponibili":"Mesas máximas disponibles",
+
+"testoQualleIngreso":"Debes escribir el número 1 o 2. Inténtelo de nuevo.",
+"testoDisponibiliSolo":"Disponible",
+"quantiTavoliPista":"¿Cuántas mesas para la zona de la pista (standard) desea reservar?",
+
+"qualleIngresoAccedere":"¿A cuál entrada quieres acceder?",
+"costoSolo":"costo",
+
+"tavoliDisponibili":"Mesas (entrada standard) disponibles",
+
+"nienteEventi":"Actualmente no hay eventos programados. Por favor, contáctenos pronto por este medio o síganos en redes sociales, donde publicaremos los próximos eventos. Gracias.",
+"durataEvento": "El evento durará",
+"giorni":"días",
+"perEvento":"Para el evento",
+"sceltoEvento":"Has elegido el evento",
+"situatoIn":"ubicado en",
+"dataEventoe":"la fecha del evento es",
+"dalleore":"desde horas",
+"terminaInData":"el evento finaliza en la fecha",
+"quantiOspitiEvento":"¿Asistirás al evento solo o acompañado? Debes indicar cuántas personas te acompañarán. El número máximo de acompañantes es de",
+
+"partecipazioneSingola":"Ten en cuenta que esta reserva es para un solo participante, por lo que no podrás ir acompañado/a. ",
+"seItuoiConoscenti":"Si tus amigos desean asistir al evento, deberán reservar su participación por su cuenta utilizando el mismo método. ",
+"numeroIllimitatoPersone":"Te informamos que puedes asistir al evento acompañado/a de un número ilimitado de personas.",
+"piudiUnEvento":"Hay más de un evento en el calendario, introduce el número que aparece a la izquierda del evento. Estos son nuestros eventos:",
+"evento":"Evento",
+"descrizioneAggiuntiva":"información adicional",
+"noDescrizione":"no se ha añadido ninguna información adicional.",
+"eventiConDescrizioni":"Estos son nuestros eventos con sus descripciones:",
+"noPartecipazioni":"No encontramos registros de tu asistencia a eventos con este contacto",
+"noAltrePartecipazioni":"No tenemos constancia de que vayas a asistir a ningún otro evento con tu contacto.",
+"altrePartecipazioni":"Tenemos constancia que asistirás a otros eventos",
+"controllaModificheEvento":"En esta sección encontrarás los cambios realizados en el evento a lo largo de los días; te recomendamos consultar esta sección con frecuencia.",
+"noModificheEvento":"Actualmente no hay cambios para este evento.",
+"modificheSono":"Los cambios para este evento son:",
+"menuModificheEvento":"5. 👈 Cambios en el evento",
+"quindi":"Por lo tanto",
+"inseritoNellaLista":"has sido añadido/a a la lista de participantes del evento",
+"potraiDisdire":"Puedes consultar o cancelar tu participación accediendo al menú principal de este chat. Si lo deseas, puedes hacerlo ahora mismo pulsando la tecla «P». En el menú principal también podrás consultar cualquier cambio de última hora que se produzca en el evento. Gracias.",
+"eventoGiaPresente":"❎​ ERROR❗​ Tu contacto ya se encuentra en la lista de participantes de este evento.",
+"limiteNomeCaratteri":"😞 El nombre no puede tener menos de 4 caracteres ni más de 20. Inténtalo de nuevo ⚠️",
+"personeMassimoConsentito":"El número máximo de personas permitidas que pueden venir contigo es",
+"inseritoIlNumero":"En su lugar, ingresaste el número",
+"ritentaADigitare":"¡Intenta escribir de nuevo!",
+"parteciperaiConAltre":"Hemos ingresado que asistirás al evento con ",
+"personeSolo":"personas",
+"personaSolo":"persona",
+"tavoloSolo":"mesa",
+"tavoliSolo":"mesas",
+
+"digitaNumeroDa":"Ingrese un número del 0 al",
+
+"haiSceltoPrive":"Has elegido el Area VIP, precio",
+"informazioniSolo":"información",
+"haiSceltoStandard":"Has elegido la entrada standard, precio",
+"nonPrenotatoTavoli":"No has reservado mesas",
+"abbiamoInserito":"Hemos guardado que",
+"haiPrenotato":"has reservado",
+
+
+
+"costoPerTavolo":"el costo para cada mesa es de",
+"informatoAccompagnato": "y nos has informado que estarás acompañado/a por",
+
+
+
+
+
+"nostroEvento": "nuestro evento",
+"adessoDigitaNome":"​Ahora, para completar la reserva de tu participación en nuestro evento, ingresa tu nombre",
+"eventiDisponibili":"Los eventos disponibles son",
+"tuaPartecipazione":"tu participación",
+"tuePartecipazioni":"tus participaciones",
+"perCancellare":"Para eliminar",
+"scrivereIlNumero":"tienes que escribir el número que se encuentra al lado del evento.",
+"parteciperaiEvento":"participarás en el evento",
+"cancellarePartecipazione":"para cancelar tu participación en el evento",
+"stataCancellataPartecipazione":"ha sido cancelada tu participación en el evento",
+"partecipazioniAiNostriEventi":"Las participaciones en nuestros eventos con tu contacto son",
+"mostraCodiceUtente":"IMPORTANTE❗​ Muestra este código en la entrada del evento.",
+"ore": "horas",
+
+
+
+
+
+"problemaNonPrevisto" : "Hemos tenido un problema no contemplado, saliste del chat con el bot. Si quieres volver, escríbenos de nuevo en este chat. Si el problema persiste, por favor, contáctanos vía email : autoreservebot@gmail.com, para describirnos el problema. Gracias",
+
+
+"errore": "Has escrito un dato incorrecto 😔 mira las opciones anteriores e inténtalo de nuevo 👍", 
+"primoMessaggioEventi": "Para participar en el evento, escribe la siguiente palabra ➡️     bot    👈",
+"primoMessaggio": "Para programar tu cita escribe la palabra ➡️​   bot  👈", 
+"cheCategoria": "¿Qué categoría eliges?\n\n",
+"primoMenu": "\n1. 👈 Reservar una cita\n2. 👈 Ver tus reservas\n3. 👈 Cancelar tu cita\n\n",
+"primoMenuEvento": "\n1. 👈 Asiste al evento\n2. 👈 Consulta tu participación\n3. 👈 Cancela tu participación\n",
+"descrizioneEvento":"4. 👈 Descripción del evento",
+"digitaScelta": "escribe el número a la izquierda, al lado de tu elección:\n",
+"dammiNome" : "Confirmamos que la cita se ha programado correctamente. Puedes ver todas tus citas en el menú de inicio en: Ver tus reservas. \nGracias por contactarnos.", 
+"menuIniziale" : "P. ⬅️ Menú de inicio\n",
+"esciDallaChat" : "Z. ​​​​⬅️ Salir del chat ❌\n",
+"esciDallaChatEvento":"\n\nZ. ​​​​⬅️ Salir del chat ❌\n",
+"piuDate": "\nX. 👈 otras fechas libres.",
+"tornaIndietro": "A. ⬅️ Volver atrás\n",
+"nessunaCita": "No hay citas registradas con tu contacto.\n\n",
+"agendamento": "​✅  Hemos programado la cita {specialita} para {dataScelta} a las {orarioScelto} a nombre de {nomeAppuntamento}. Gracias por contactarnos.\n\n", 
+"@agendamento": {
+    "placeholders": {
+        "specialita": {
+            "type": "String"
+            },
+        "dataScelta": {
+            "type": "String"
+            },
+        "orarioScelto": {
+            "type": "String"
+            },
+         "nomeAppuntamento": {
+            "type": "String"
+            }          
+        }
+},
+
+
+
+"giaPrenotato": "Lo sentimos, pero la hora que seleccionaste ya está reservada por otro usuario. Por favor, elige otra hora, gracias.",
+"digitaNumeroperDate": "Para reservar una cita, escribe el número que se encuentra al lado de las fechas, para la categoría : ",
+
+"digitiNumeroPerOrari": "Para agendar una cita para el {dataScelta}, escribe el número que se encuentra al lado del horario:\n\n",
+"@digitiNumeroPerOrari": {
+    "placeholders": {
+        "dataScelta": {
+            "type": "String"
+            }       
+        }
+},
+"saluto": "Saliste del chat. Gracias por contactarnos, hasta luego",
+"digitaDa1A": "Debes introducir un número del 1 al ",
+"senzaLettere": "sin introducir letras",
+
+"digitaPerFascieOrarie": "Para agendar una cita {specialita} para el {dataScelta}, escribe el número que se encuentra al lado de las franjas horarias: \n\n",
+"@digitaPerFascieOrarie": {
+    "placeholders": {
+        "specialita": {
+            "type": "String"
+            },
+        "dataScelta": {
+            "type": "String"
+            }          
+        }
+},
+
+
+"orariTuttiPrenotati": "Lamentablemente, no hay horarios disponibles para la fecha {dataScelta}, todos los horarios ya están reservados.\n",
+"@orariTuttiPrenotati": {
+    "placeholders": {
+        "dataScelta": {
+            "type": "String"
+            }          
+        }
+},
+
+"digitaNomeCita": "Para confirmar la reserva, debes indicar el nombre de la persona que se presentará a la cita {specialita} para el {dataScelta} a las {orarioScelto}. Escribe el nombre, gracias\n\n",
+"@digitaNomeCita": {
+    "placeholders": {
+        "specialita": {
+            "type": "String"
+            },
+        "dataScelta": {
+            "type": "String"
+            },
+        "orarioScelto": {
+            "type": "String"
+            }        
+        }
+},
+
+"dalle" : "desde",
+"alle" : "hasta",
+
+"aNomeDi": "a nombre de",
+"per":  "para",
+"alleOre": "a las",
+"perCancellareCita": "para cancelar su cita",
+"digita": "ingresa",
+"eStatoCancellatoCita": "La cita ha sido cancelada: \n",
+"linea": "​➖​​➖​​➖​​➖​​➖​​➖​​➖",
+"citasRimasti": "Las citas para tu contacto son:",
+"noCitas": "\nNo hay citas registradas con tu contacto\n",
+
+"comment_pdfFile": "--- STRINGHE DELLA UI ---",
+
+    "fileName": "ListaDeReservas",
+    "tituloPdf": "REPORTE DE CITAS AGENDADAS",
+    "subtituloPdf": "Documento generado el: ",
+    "testoNomeHeaderPdf": "Nombre",
+    "testoDataHeaderPdf": "Fecha",
+    "testoOraHeaderPdf": "Hora",
+    "testoFinalPage": "Conserve este documento.",
+    "testoTerminiCondizioni": "Términos y condiciones",
+    "testoAcettareTermini" : "Para usar la aplicación «Reserve Bot», debes leer y aceptar la Privacy policy y los Términos y condiciones.",
+     "testoBottonNascondiTesto":"Ocultar texto",
+    "testoBottonLeggiTutto":"Leer todo",
+    "testoHoLettoEaccettoTermini":"He leído y acepto la «Privacy policy» y los términos y condiciones",
+    "testoBottoneRiffiutaEsci":"Rechazar y salir",
+    "testoBottoneAccetta":"ACEPTAR"
+
+
+
+
+
+
+
+
+
+}

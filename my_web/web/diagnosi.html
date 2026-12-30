@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!--
+  NUOVO — Pagina di prova (solo per noi, non per i partecipanti).
+  Va nella cartella web/ del progetto reserve_bot_web: "flutter build web" la copia in
+  build/web e "npx wrangler deploy" la pubblica su https://reservebot.org/diagnosi.html
+  La pagina non invia niente al server: mostra solo i valori sullo schermo.
+  Quando abbiamo finito si può cancellare.
+-->
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prova dello schermo</title>
+<style>
+  body { margin: 0; padding: 16px; font-family: system-ui, sans-serif; background: #fff; color: #111; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p { font-size: 14px; margin: 0 0 14px; color: #444; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  td { border-bottom: 1px solid #ddd; padding: 6px 4px; vertical-align: top; }
+  td:first-child { color: #555; width: 45%; }
+  td:last-child { font-weight: 600; word-break: break-all; }
+  #esito { margin: 14px 0; padding: 10px 12px; border-radius: 8px; background: #eef3f7; font-size: 15px; font-weight: 600; }
+  #riga { margin-top: 16px; height: 20px; width: 200px; background: #1f6feb; color: #fff; font-size: 12px; line-height: 20px; padding-left: 6px; box-sizing: border-box; }
+  #campione { position: absolute; visibility: hidden; font-size: 16px; }
+</style>
+</head>
+<body>
+<h1>Prova dello schermo</h1>
+<p>Apri questa pagina da Chrome, da Instagram e da Facebook e fai uno screenshot ogni volta.</p>
+<div id="esito"></div>
+<table id="valori"></table>
+<div id="riga">200 pixel CSS</div>
+<span id="campione">Testo di 16 pixel</span>
+
+<script>
+  const ua = navigator.userAgent;
+  const browser = /Instagram/.test(ua) ? 'Instagram'
+    : /FBAN|FBAV|FB_IAB/.test(ua) ? 'Facebook'
+    : /TikTok|musical_ly|BytedanceWebview/.test(ua) ? 'TikTok'
+    : /Telegram/.test(ua) ? 'Telegram'
+    : /; wv\)/.test(ua) ? 'Browser interno di un\'app'
+    : 'Browser normale';
+
+  // Grandezza del testo: un testo di 16 pixel, quanto è grande davvero?
+  const campione = document.getElementById('campione');
+  const testoReale = parseFloat(getComputedStyle(campione).fontSize);
+  const radice = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  const zoomTesto = testoReale / 16;
+
+  // Zoom della pagina: quanto è larga la pagina rispetto allo schermo.
+  const vv = window.visualViewport;
+  const zoomPagina = screen.width / window.innerWidth;
+
+  const valori = [
+    ['Aperta da', browser],
+    ['Zoom del testo', zoomTesto.toFixed(2)],
+    ['Zoom della pagina (schermo / pagina)', zoomPagina.toFixed(2)],
+    ['Larghezza pagina (innerWidth)', window.innerWidth],
+    ['Altezza pagina (innerHeight)', window.innerHeight],
+    ['Larghezza documento (clientWidth)', document.documentElement.clientWidth],
+    ['Larghezza schermo (screen.width)', screen.width],
+    ['Pixel per punto (devicePixelRatio)', window.devicePixelRatio],
+    ['Zoom visivo (visualViewport.scale)', vv ? vv.scale.toFixed(2) : 'non disponibile'],
+    ['Larghezza visiva (visualViewport.width)', vv ? Math.round(vv.width) : 'non disponibile'],
+    ['Carattere della pagina (html)', radice + ' px'],
+    ['Testo di 16 px misurato', testoReale + ' px'],
+    ['User agent', ua],
+  ];
+  document.getElementById('valori').innerHTML =
+    valori.map(([nome, valore]) => '<tr><td>' + nome + '</td><td>' + valore + '</td></tr>').join('');
+
+  document.getElementById('esito').textContent =
+    zoomTesto > 1.05 ? 'Il browser ingrandisce il testo del ' + Math.round((zoomTesto - 1) * 100) + '%.'
+    : Math.abs(zoomPagina - 1) > 0.05 ? 'Il browser cambia lo zoom della pagina (' + zoomPagina.toFixed(2) + ').'
+    : 'Testo e pagina hanno la grandezza normale.';
+</script>
+</body>
+</html>

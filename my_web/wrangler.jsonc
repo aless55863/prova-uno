@@ -1,0 +1,13 @@
+{
+  "name": "reservebot",                      // nome del Worker della pagina
+  "compatibility_date": "2026-11-19",
+  "preview_urls": false,
+  "workers_dev": false,
+    "routes": [
+    { "pattern": "reservebot.org", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./build/web",              // la cartella creata da flutter build web
+    "not_found_handling": "single-page-application" // ogni indirizzo (anche /e/...) riceve index.html
+  }
+}
